@@ -8,7 +8,11 @@ Fecha: _01/02/2022_
 - MarioGarcía Prieto, UO279079
 
 ## Reparto de tareas:
-Mirar la documentación de la practica por parte de todos los integrantes del grupo
+Cada Integrante hara una aprte de la documentacion: 
+- Adrian Estrada hará la Introduccion
+- Mario hará el Requirements Overview  
+- Valentin hará los Quality Goals
+- Ignacio hará los Stakeholders  
 
 ## Revisiones:
 
