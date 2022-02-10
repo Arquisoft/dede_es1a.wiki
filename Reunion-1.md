@@ -9,11 +9,21 @@ Fecha: _08/02/2022_
 
 ## Reparto de tareas:
 Cada Integrante hara una aprte de la documentacion: 
-- Adrian Estrada hará la Introduccion
-- Mario hará el Requirements Overview  
-- Valentin hará los Quality Goals
-- Ignacio hará los Stakeholders  
-
+- Adrian Estrada: 
+   - *1. Introduction and Goals*
+   - *2. Architecture Constraints*
+- Mario García:
+   - *3. System Scope and Context*
+   - *4.1 Technology Decisions*
+- Valentin Dumitru:
+   - *5. Building Block View*
+   - *6. Runtime View*
+- Ignacio Gómez:
+   - *8. Cross Cutting Concepts*
+   - *9. Design Decisions*
+- Jorge Toraño:
+   - *10.Quality Requirements*
+   - *4.2 How to achieve key quality objectives*
 ## Revisiones:
 
 ## Decisiones tomadas:
