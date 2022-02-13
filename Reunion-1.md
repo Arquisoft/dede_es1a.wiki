@@ -30,10 +30,10 @@ Cada Integrante hara una aprte de la documentacion:
 **Documentacion**
 
 - La documentacion se hará en inglés. 
+- Para los diagramas de la documentación usaremos Draw.io
 
 **Decisiones tecnologicas**
 
 - Para la base de datos usaremos MongoDB
 - El entorno de desarrollo que usaremos es Visual Studio Code
 - Para la librería de css podemos usar Bootstrap
-- Para los diagramas de la documentación usaremos Draw.io
