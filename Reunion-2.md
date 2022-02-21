@@ -1,7 +1,17 @@
-Puesta en común del trabajo individual de cada integrante, seguido del despliegue de la documentación.
-Falta el de Adrian Estrada, se volverá a desplegar en cuanto tenga su parte integrada.
+Fecha: _20/02/2022_
 
-Cambio de repartimiento de trabajo:
+## Lista de participantes:
+- Ignacio Gómez Gasch, UO271548
+- Jorge Toraño Herrera, UO276853
+- Valentín Dumitru, UO272867
+- MarioGarcía Prieto, UO279079
+
+## Reparto de tareas:
+
+## Revisiones:
+Se ha revisado la documentación realizada por cada uno de los integrantes del grupo.
+## Decisiones tomadas:
 Jorge Toraño hará, aparte de revisar y mejorar su respectivo apartado, dos diagramas de runtime view. Y Valentin Dumitru hará dos más, quedando en total cuatro, mas los dos hechos desde la reunión anterior.
 
-Por lo demas, todo queda igual. Si algo se tiene que mejorar, lo hará el que le fue encargada esa parte.
+Los fallos encontrados, seran solucionados por el correspondiente autor de dicha parte de la documentación.
+
