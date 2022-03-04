@@ -14,7 +14,7 @@ En esta reunión hemos designado las tareas que vamos a realizar para el dia 08/
 El reparto de tareas realizado es el siguiente:
 - Adrian: Una vista para la presentacion de la web
 - Valentín: La vista de la web de el catalogo
-- Ignacio: Una pequeña estructura de base de datos
+- Ignacio: Una pequeña estructura de base de datos [#58](https://github.com/Arquisoft/dede_es1a/issues/58)
 - Jorge: La api que relacione la vista y la base de datos
 ## Revisiones
 
