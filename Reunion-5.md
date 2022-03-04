@@ -1,0 +1,16 @@
+Fecha: _04/03/2022_
+
+## Lista de participantes:
+- Ignacio Gómez Gasch, UO271548
+- Valentín Dumitru, UO272867
+- Adrián Estrada González, UO276900
+- Jorge Toraño Herrera, UO276853
+
+## Contenido
+
+En esta reunión hemos designado las tareas que vamos a programar:
+- Adrian: Una vista para la presentacion de la web
+- Valentín: La vista de la web de el catalogo
+- Ignacio: Una pequeña estructura de base de datos
+- Jorge: La api que relacione la vista y la base de datos
+
