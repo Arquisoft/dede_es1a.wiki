@@ -8,9 +8,14 @@ Fecha: _04/03/2022_
 
 ## Contenido
 
-En esta reunión hemos designado las tareas que vamos a programar:
+En esta reunión hemos designado las tareas que vamos a realizar para el dia 08/03/2022
+
+## Reparto de tareas
+El reparto de tareas realizado es el siguiente:
 - Adrian: Una vista para la presentacion de la web
 - Valentín: La vista de la web de el catalogo
 - Ignacio: Una pequeña estructura de base de datos
 - Jorge: La api que relacione la vista y la base de datos
+## Revisiones
 
+## Decisiones tomadas:
