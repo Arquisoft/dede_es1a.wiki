@@ -6,7 +6,7 @@ Fecha: _08/02/2022_
 - Adrián Estrada González, UO276900
 - Valentín Dumitru, UO272867
 
-##Contenido
+## Contenido
 En esta reunión se va a volver a repartir desde cero dado que Mario García Prieto ya no estará trabajando en el grupo [#38](https://github.com/Arquisoft/dede_es1a/issues/38). Como consecuencia, se repartirá de nuevo todo el trabajo y a cada integrante le tocará a más, pero a su vez se gastará menos tiempo en organizar y en comunicar las cosas. 
 
 Se ha hablado sobre los proyectos y los milestones. 
