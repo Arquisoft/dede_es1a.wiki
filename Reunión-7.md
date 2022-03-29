@@ -15,4 +15,5 @@ Las funcionalidades que se llevaran a cabo para el segundo prototipo seran:
 - Valentín Dumitru incluir los filtros en la vista del catálogo [#95](https://github.com/Arquisoft/dede_es1a/issues/95)
 - Jorge Toraño Herrera: vista del carrito de la tienda [#96](https://github.com/Arquisoft/dede_es1a/issues/96), 
 ## Revisiones
+Se han revisiado los pull request del registro del usuario y del inicio de sesión y había problemas de duplicidad 
 ## Decisiones tomadas:
