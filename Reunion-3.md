@@ -31,6 +31,7 @@ El repartimiento del trabajo de documentación será el siguiente:
    - *4. Solution Strategy*
    - *10.Quality Requirements*
    - *11. Risks and Technical Debts*
+
 En relación a la aplicacion, se repartirá de la siguiente forma:
 - Front End:
    - Adrián
