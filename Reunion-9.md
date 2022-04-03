@@ -1,4 +1,4 @@
-Fecha: _29/03/2022_
+Fecha: _02/03/2022_
 
 ## Lista de participantes:
 - Ignacio Gómez Gasch, UO271548
