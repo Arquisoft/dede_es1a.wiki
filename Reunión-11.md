@@ -16,7 +16,7 @@ Las tareas que se van a realizar para el día 19/04/2022 serán:
 
 - Adrián Estrada González: Añadir las comprobaciones y los mensajes de error para las vistas de registro e inicio de sesión y las pruebas para estos componentes [#151](https://github.com/Arquisoft/dede_es1a/issues/151)y [#152](https://github.com/Arquisoft/dede_es1a/issues/152)
 
-- Jorge Toraño Herrera: Crear el formulario para introducir el método de pago por parte del usuario [#107] y las pruebas para este componente [#167](https://github.com/Arquisoft/dede_es1a/issues/107)
+- Jorge Toraño Herrera: Crear el formulario para introducir el método de pago por parte del usuario [#107](https://github.com/Arquisoft/dede_es1a/issues/107) y las pruebas para este componente [#167](https://github.com/Arquisoft/dede_es1a/issues/107)
 
 ## Revisiones
 
