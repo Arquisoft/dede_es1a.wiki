@@ -16,4 +16,4 @@ Fecha: _19/04/2022_
 - Adrián Estrada González: Completo correctamente las tareas asignadas en la anterior reunión
 
 ## Decisiones tomadas:
-Se ha decido cambiar la plataforma en la que se va a desplegar la aplicación a AWS [#168](https://github.com/Arquisoft/dede_es1a/issues/168)
+Se ha decidido cambiar la plataforma en la que se va a desplegar la aplicación a AWS [#168](https://github.com/Arquisoft/dede_es1a/issues/168)
