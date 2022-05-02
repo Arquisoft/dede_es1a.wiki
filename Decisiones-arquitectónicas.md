@@ -15,7 +15,7 @@ Las imagenes de los productos utilizados en la aplicación se han almacenado en 
 ### Documentación asociada:
 - https://cloudinary.com/
 
-## Despligue de la aplicación
+## Despliegue de la aplicación
 La apliación ha sido desplegada en AWS(Amazon Web Service). Uno de los punto por lo que se ha escogido esta tecnología, es su uso actualmente en el mundo laboral hoy en día.
 
 ### Documentación asociada:
